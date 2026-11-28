@@ -2,8 +2,8 @@
 
 Hi, I'm **Andrii Zhukovskyi**, an independent developer. **Dre Dev** is the name I publish my mobile apps and free web calculators under. It is a one-person project: I design, build and support every app myself.
 
-🌐 **[zhukovskyi.space](https://zhukovskyi.space/)**: every app, free calculators, guides and the blog
-📱 **[All apps](https://zhukovskyi.space/apps/)** · ✉️ [mobile.support@zhukovskyi.space](mailto:mobile.support@zhukovskyi.space)
+🌐 **[zhukovskyi.space](https://zhukovskyi.space/)**: every app, free calculators, guides and the blog<br>
+📱 **[All apps](https://zhukovskyi.space/apps/)** · ✉️ [mobile.support@zhukovskyi.space](mailto:mobile.support@zhukovskyi.space)<br>
 🛠️ Open-source developer tools live on my main account: **[@andronaft](https://github.com/andronaft)**
 
 **What every app has in common:** each one does one job, works offline, needs no account, shows no ads and keeps your data on the phone. Most are free with an optional Pro upgrade.
